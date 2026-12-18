@@ -20,8 +20,8 @@ Claude ──HTTPS──▶ Caddy (Let's Encrypt) ──▶ oauth-gateway ──
 On the machine that will run it (Linux, macOS, or Windows with WSL 2), with Docker installed:
 
 ```bash
-git clone https://github.com/gnani596/gnani596.github.io.git
-cd gnani596.github.io/garmin-mcp-connector
+git clone https://github.com/gnani596/garmin-mcp-connector.git
+cd garmin-mcp-connector
 ./setup.sh
 ```
 
